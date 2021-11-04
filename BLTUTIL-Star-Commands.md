@@ -15,6 +15,7 @@ The [[BLTUTIL ROM]] provides *Commands to manage sideways RAM/ROM/Flash, Heap Ma
 * [[*BLSOUND|COMMAND:BLSOUND]]
 * [[*BLSAMLD|COMMAND:BLSAMLD]]
 * [[*BLSAMMAP|COMMAND:BLSAMMAP]]
+* [[*BLSAMCLR|COMMAND:BLSAMCLR]]
 
 ## Heap Management
 
