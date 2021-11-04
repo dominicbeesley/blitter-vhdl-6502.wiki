@@ -10,10 +10,10 @@ As well as replacing or upgrading the CPU the boards provide a set of enhancemen
 
 Memory expansion:
 * Full Sideways ROM/RAM in various configurations (Flash EEPROM, Fast RAM, Battery Backed RAM)
-* Page-Wide expansion (access to all memory and devices using [https://raw.githubusercontent.com/dominicbeesley/DataCentre/master/jim-spec-2019.txt FRED/JIM] paging)
+* Page-Wide expansion (access to all memory and devices using [FRED/JIM](https://raw.githubusercontent.com/dominicbeesley/DataCentre/master/jim-spec-2019.txt) paging)
 * For 16/32 bit CPUs a linear address space
 * Soft or Hard CPUs with separate configurations
 * Alternative CPU's. The main CPU can be replaced with either an FPGA IPCore CPU (T65) or with a plug-in cpu
 * Two ROM sets for 16 bit CPUs which can be switched at boot time
 
-This site, as well as documenting the VHDL sources, will document the usage of the [Blitter Support ROM] which provides various services and extensions to he BBC MOS.
+This site, as well as documenting the VHDL sources, will document the usage of the [[Blitter Support ROM]] which provides various services and extensions to he BBC MOS.
