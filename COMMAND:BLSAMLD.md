@@ -1,4 +1,4 @@
-# *BLSAMLD <filename> <SN> [reploffs]
+# *BLSAMLD \<filename\> \<SN\> [reploffs]
 ------------------------------------
 
 * SN      - sample slot number in hex 0..1F
