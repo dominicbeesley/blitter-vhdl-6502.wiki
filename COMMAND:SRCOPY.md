@@ -1,4 +1,4 @@
-# *SRCOPY <dest> <src> (Blitter only)
+# *SRCOPY \<dest\> \<src\> (Blitter only)
 
 Copy from one ROM slot to another
 
