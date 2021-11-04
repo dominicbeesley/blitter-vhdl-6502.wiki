@@ -11,4 +11,5 @@ The BLTUTIL ROM can also be used with the Hoglet 1MHz bus FPGA board withe the [
 
 ## Further Reading
 * [[Physical Memory Map]] - how the large memory map is constructed
-* [*Commands](BLTUTIL:STARCommands)
+* [[*Commands|BLTUTIL:STARCommands]] - command line tools
+* [[API|BLTUTIL:API]] - OSWORD and other software APIs
