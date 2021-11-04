@@ -1,4 +1,4 @@
-# *SRLOAD <filename> <id> [I][X|0|1\] (Blitter only)
+# *SRLOAD \<filename\> \<id\> [I][X|0|1\] (Blitter only)
 
 * F - force (ignore any errors)
 * I - ignore memory inhibit
