@@ -1,4 +1,4 @@
-# *BLSAMMAP <CH> <SN>
+# *BLSAMMAP \<CH\> \<SN\>
 --------------------
 
 * CH      Channel number 0..7
