@@ -16,4 +16,4 @@ Memory expansion:
 * Alternative CPU's. The main CPU can be replaced with either an FPGA IPCore CPU (T65) or with a plug-in cpu
 * Two ROM sets for 16 bit CPUs which can be switched at boot time
 
-This site, as well as documenting the VHDL sources, will document the usage of the [[Blitter Support ROM]] which provides various services and extensions to he BBC MOS.
+This site, as well as documenting the VHDL sources, will document the usage of the [[Blitter Support ROM|BLTUTIL ROM]] which provides various services and extensions to he BBC MOS.
