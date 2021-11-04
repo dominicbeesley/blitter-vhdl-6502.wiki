@@ -4,7 +4,7 @@
 ChipRAM and hardware registers can be accessed using the FRED/JIM paging mechanism on all processors or 
 directly by processors that support >64k addressing i.e. 65816, 68008, 68000, etc
 
-The map below shows the memory map that is maintained by the [[Blitter Support Rom]]
+The map below shows the memory map that is maintained by the [[Blitter Support Rom|BLTUTIL ROM]]
 
 
         00 0000         +-----------------------+----+
