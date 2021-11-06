@@ -1,12 +1,13 @@
 # Blitter Board Firmware
 
-The "Blitter board" is a series of boards aimed at the Acorn 8-bit Microcomputer they can replace the CPU in an Acorn 8-bit computer such as the BBC Micro, Electron or Master to provide extra functionality and the ability to use different CPUs. Though the boards are designed primarily to be use in the Acorn series of computers the Mk.3 board could be used to replace a 6502, 65c02, 65816 in other machines so long as it can be made to physically fit. This site, however, is dedicated to the vhdl firmware for using the board in an Acorn 8-bit machine. 
+The "Blitter board" is a series of boards aimed at the Acorn 8-bit Microcomputer range. The board can replace the CPU in an Acorn 8-bit computer such as the BBC Micro, Electron or Master to provide extra functionality and the ability to use different CPUs in place of the 6502. Though the boards are designed primarily to be use in the Acorn series of computers. However, the Mk.3 board could be used to replace a 6502, 65c02, 65816 in other machines so long as it can be made to physically fit. This site, however, is dedicated to the vhdl firmware for using the board in Acorn 8-bit machines. 
 
 As well as replacing or upgrading the CPU the boards provide a set of enhancements to the machine:
 
-* A blitter - a co-processor which can plot graphics to screen memory very quickly - roughly modelled on the Amiga's Blitter (Agnus)
-* A sound chip - an enhanced sound card which provides 4 or more 8 bit PCM channels - roughly modelled on the Amiga's Paula sound chip
+* Blitter - a co-processor which can plot graphics to screen memory very quickly - roughly modelled on the Amiga's Blitter (Agnus)
+* Sound chip - an enhanced sound card which provides 4 or more 8 bit PCM channels - roughly modelled on the Amiga's Paula sound chip
 * A raster chaser - "Aeris" a co-processor which can update hardware registers at various points on the screen during screen scanning - analogous to but quite different to the Amiga's Copper
+* DMA - a pseudo DMA which can be used to rapidly move data in memory or to stream data to or from Hardware
 
 Memory expansion:
 * Full Sideways ROM/RAM in various configurations (Flash EEPROM, Fast RAM, Battery Backed RAM)
