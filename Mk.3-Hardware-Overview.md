@@ -59,7 +59,7 @@ These could be used in Alternate firmwares for simple user interfacing. In the c
 
 # Firmware BOOT Config
 
-This header is intended to be used to configure the firmware at boot/reset time. The pins are connected to [[expansion PORT G|FPGADEV:EXP:PORTS]] which is read during reset by the current firmware. They can be used as General I/O in [[Alternate firmwares|FPGADEV:Overview]]
+This header is intended to be used to configure the firmware at boot/reset time. The pins are connected to [[expansion PORT G|FPGADEV:EXP:PORTS]] which is read during reset by the current firmware. They can be used as General I/O in [[Alternate firmwares|FPGA Development Overview]]
 
 # User jumpleads / AUX IO
 
