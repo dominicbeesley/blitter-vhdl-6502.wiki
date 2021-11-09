@@ -1,4 +1,4 @@
-The Mk.3 board is intended to provide as many facilities as possible in a form factor that will fit neatly in a BBC Model A/B/B+, Electron or Master 128.
+The Mk.3 board is intended to provide as many facilities as possible in a form factor that will fit neatly in a BBC Model A/B/B+, Electron or Master 128. It is hoped that it might prove useful in other 6502 computers for general FPGA development.
 
 ![Hardware as a png](https://github.com/dominicbeesley/blitter-vhdl-6502/blob/main/doc/mk3-components.png?raw=true)
 
