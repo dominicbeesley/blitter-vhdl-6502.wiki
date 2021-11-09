@@ -2,6 +2,9 @@ The Mk.3 board is intended to provide as many facilities as possible in a form f
 
 ![Hardware as a png](https://github.com/dominicbeesley/blitter-vhdl-6502/blob/main/doc/mk3-components.png?raw=true)
 
+![Hardware as a png](https://github.com/dominicbeesley/blitter-vhdl-6502/blob/main/doc/mk3-components.avg?raw=true)
+
+
 # FPGA, 48MHz oscillator, JTAG, Reset FPGA
 
 These form the heart of the board. The FPGA controls all the other resources. If you wish to develop your own Firmware then you will need to program this first. See [[FPGA Development Overview]] for documentation and examples
