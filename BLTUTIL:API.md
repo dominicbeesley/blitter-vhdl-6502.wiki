@@ -61,7 +61,7 @@ be &FF80 and the sys flag will be set
 
 ## OSWORD 99, OP=&10 Allocate Chip RAM from Heap
 
-Allocate a block of memory from the heap. Blocks are always allocated as a whole number of pages.
+Allocate a block of memory from the [[heap|BLTUTIL:Heap]]. Blocks are always allocated as a whole number of pages.
 
 First any previously freed memory will be searched for the smallest block that is large enough to fulfil the request. If no matching block is found then the heap will try to extend downwards, if there is not room then the call will fail and return $FFFF. The current implementation allows a maximum of 64 blocks on the heap.
 
@@ -76,7 +76,7 @@ The call may fail if there is not enough free space or the Blitter or Paula can'
 ## OSWORD 99, OP=&11 Free a block of memory
 
 A previously allocated block will be freed. The block will be returned either to the list of free blocks or merged with
-any neighbouring blocks. If the block is at the bottom of the heap the heap will close up.
+any neighbouring blocks. If the block is at the bottom of the [[heap|BLTUTIL:Heap]] the heap will close up.
 
         Input
                 +3..4   Page number of the block to free.
@@ -89,7 +89,7 @@ By default the heap can grow all the way down to the top of the
 
 # OSWORD 99, OP=&12 Set HEAPBOT (not yet implemented)
 
-The heap grows downwards from the upper limit (Blitter=1DFFFF, Paul=07FFFF) towards HEAPBOT (default 010000)
+The [[heap|BLTUTIL:Heap]] grows downwards from the upper limit (Blitter=1DFFFF, Paul=07FFFF) towards HEAPBOT (default 010000)
 This call can be used to set HEAPBOT, if HEAPBOT cannot be moved (i.e. < 01000 or > hardware limit or clashes
 with already allocated heap an error will be indicated in the return value)
 
