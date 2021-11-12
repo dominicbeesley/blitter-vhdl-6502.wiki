@@ -37,8 +37,14 @@ The map below shows the memory map that is maintained by the [[Blitter Support R
                         |                       |    |
                         | Flash repeats         | B  |
                         |                       |    |  
-        FE 0000 (BP)    +-----------------------+----+
-                        | BLANK                 |    |
+        C0 0000 (BP)    +-----------------------+----+
+                        | RESERVED              |    |
+        FA 0000 (BP)    +-----------------------+----+
+                        | HDMI memory and       |    |
+                        | registers             |    |
+        FC 0000 (BP)    +-----------------------+----+
+                        | Debug and version     |    |
+                        | info                  |    |
         FE FC00 (B)     +-----------------------+----+
                         | Chipset registers     | BP |
         FE FD00 (B)     +-----------------------+----+  
