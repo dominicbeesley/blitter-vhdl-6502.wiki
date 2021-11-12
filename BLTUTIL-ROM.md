@@ -3,7 +3,7 @@ The Blitter Support ROM (BLTUTIL) can be installed in a BBC Micro, Electron or M
 
 * Sideways RAM/ROM/Flash utilities
 * SOUND/ENVELOPE extensions to allow samples to be played from BASIC
-* Heap memory management
+* [[Heap|BLTUTIL:Heap]] memory management
 * Turbo mode utilities
 * Utilities
 
