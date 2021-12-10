@@ -1,10 +1,16 @@
+# Blitter Board
+
+This hardware and firmware started out as an experiment to test out what an 8-bit Acorn microcomputer would be like if it had advanced DMA, graphics and sound capabilities of mid-1980's computers such as the Amiga or Atari ST. Since then the capabilities of the board and the firmware have grown such that it is much more than this...but a better name has not yet been suggested.
+
 # Hardware
 
-The "Blitter board" is not solely intended to be used with this firmware. It could be used to try out FPGA designs in any 65xx or 65816 motherboard. For an oversight of the hardware features see [[Mk.3 Hardware Overview]]
+For an oversight of the hardware features see [[Mk.3 Hardware Overview]]. 
 
-# Blitter Board Firmware
+The "Blitter board" is a series of boards aimed at the Acorn 8-bit Microcomputer range. The board can replace the CPU in an Acorn 8-bit computer such as the BBC Micro, Electron or Master to provide extra functionality and the ability to use different CPUs in place of the 6502. Though the boards are designed primarily to be use in the Acorn series of computers. However, the Mk.3 board could be used to replace a 6502, 65c02, 65816 in other machines so long as it can be made to physically fit.
 
-The "Blitter board" is a series of boards aimed at the Acorn 8-bit Microcomputer range. The board can replace the CPU in an Acorn 8-bit computer such as the BBC Micro, Electron or Master to provide extra functionality and the ability to use different CPUs in place of the 6502. Though the boards are designed primarily to be use in the Acorn series of computers. However, the Mk.3 board could be used to replace a 6502, 65c02, 65816 in other machines so long as it can be made to physically fit. This site, however, is dedicated to the vhdl firmware for using the board in Acorn 8-bit machines. 
+# Firmware
+
+This site, however, is dedicated to the vhdl firmware for using the board in Acorn 8-bit machines. 
 
 As well as replacing or upgrading the CPU the boards provide a set of enhancements to the machine:
 
@@ -20,5 +26,16 @@ Memory expansion:
 * Soft or Hard CPUs with separate configurations
 * Alternative CPU's. The main CPU can be replaced with either an FPGA IPCore CPU (T65) or with a plug-in cpu
 * Two ROM sets for 16 bit CPUs which can be switched at boot time
+
+HDMI output:
+* Experimental at this stage
+* Provide a HDMI framebuffer with expanded screen modes and capabilites
+
+Other:
+* SDCARD slot
+* i2c expansion
+* Real Time Clock
+* Configuration EEPROM (as on the BBC Master)
+
 
 This site, as well as documenting the VHDL sources, will document the usage of the [[Blitter Support ROM|BLTUTIL ROM]] which provides various services and extensions to he BBC MOS.
