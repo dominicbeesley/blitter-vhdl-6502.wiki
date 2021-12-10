@@ -1,3 +1,7 @@
+# Hardware
+
+The "Blitter board" is not solely intended to be used with this firmware. It could be used to try out FPGA designs in any 65xx or 65816 motherboard. For an oversight of the hardware features see [[Mk.3 Hardware Overview]]
+
 # Blitter Board Firmware
 
 The "Blitter board" is a series of boards aimed at the Acorn 8-bit Microcomputer range. The board can replace the CPU in an Acorn 8-bit computer such as the BBC Micro, Electron or Master to provide extra functionality and the ability to use different CPUs in place of the 6502. Though the boards are designed primarily to be use in the Acorn series of computers. However, the Mk.3 board could be used to replace a 6502, 65c02, 65816 in other machines so long as it can be made to physically fit. This site, however, is dedicated to the vhdl firmware for using the board in Acorn 8-bit machines. 
