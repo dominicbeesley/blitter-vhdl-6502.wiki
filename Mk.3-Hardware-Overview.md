@@ -41,7 +41,8 @@ NOTE: this header is connected direct to FPGA pins and is NOT 5V tolerant. Exter
 # CPU/RPi expansion headers
 
 These headers can be used for User Expansion projects or to take a series of "hard CPU" expansion boards:
-* [[65x02, 65816, 6809|CPUEXP:65xx:6x09]]*
+* [[65x02, 65816, 6809|CPUEXP:65xx:6x09]]
+* [[6800|CPUEXP:68k]]
 * [[68000/68008/68010|CPUEXP:68k]]
 * [[8088/8086|CPUEXP:8088:8086]]**
 * [[Z80|CPUEXP:Z80]]*
@@ -55,7 +56,7 @@ The expansion headers carry a set of signals from [[multiplexed PORTs|FPGADEV:EX
 
 # User buttons, Status LEDs
 
-These could be used in Alternate firmwares for simple user interfacing. In the current Firmwares they provide simple debugging facilities.
+These could be used in Alternate firmwares for simple user interfacing, in the current firmwares they provide simple debugging facilities.
 
 # Firmware BOOT Config
 
