@@ -43,7 +43,7 @@ NOTE: this header is connected direct to FPGA pins and is NOT 5V tolerant. Exter
 These headers can be used for User Expansion projects or to take a series of "hard CPU" expansion boards:
 * [[65x02, 65816, 6809|CPUEXP:65xx:6x09]]
 * [[6800|CPUEXP:68k]]
-* [[68000/68008/68010|CPUEXP:68k]]
+* [[68000/68008*/68010|CPUEXP:68k]]
 * [[8088/8086|CPUEXP:8088:8086]]**
 * [[Z80|CPUEXP:Z80]]*
 * [[ARM|CPUEXP:ARM]]**
