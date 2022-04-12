@@ -54,9 +54,9 @@ The map below shows the memory map that is maintained by the [[Blitter Support R
                         +-----------------------+----+
 
 HEAPTOP may be at:
- 08 0000 - Paula
- Top of ChipRAM on Blitter if BB RAM is fitted
- Top of ChipRAM - 02 0000 if BB RAM is not fitted (rest used for volatile SWRAM)
+ - 08 0000 - Paula
+ - Top of ChipRAM on Blitter if BB RAM is fitted
+ - Top of ChipRAM - 02 0000 if BB RAM is not fitted (rest used for volatile SWRAM) - note: current firmware BB RAM is always present
 
 TODO: Add info on VERSION banks and repeating chipset/version
 
