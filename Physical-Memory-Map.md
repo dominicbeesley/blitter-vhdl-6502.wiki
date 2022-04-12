@@ -20,14 +20,14 @@ The map below shows the memory map that is maintained by the [[Blitter Support R
         HEAPBOT         +-----------------------+----+  see HEAP OSWORD, ...
                         |                       |    |
                         | Memory heap           | BP |  Used by various commands to load data
-        HEAPTOP         |                       |    |  
-        1C 0000 (B)     +-----------------------+----+  see HEAP OSWORD, ...    
-        08 0000 (P)     |                       |    |
-                        | SWRAM                 | B  |  
                         |                       |    |  
-        20 0000 (B)     +-----------------------+----+
+        HEAPTOP         +-----------------------+----+  see HEAP OSWORD, ...    
                         |                       |    |
-                        | RAM repeats           | B  |
+                        | Empty (depending on   | B  |
+                        |  what ram is fitted)  |    |  
+        60 0000 (B)     +-----------------------+----+
+                        |                       |    |
+                        | Battery backed SWRAM  | B  |
                         |                       |    |  
         80 0000 (B)     +-----------------------+----+
                         |                       |    |
@@ -52,6 +52,12 @@ The map below shows the memory map that is maintained by the [[Blitter Support R
         FF 0000 (B)     +-----------------------+----+  
                         + BBC Micro main board  | B  |
                         +-----------------------+----+
+
+HEAPTOP may be at:
+ 08 0000 - Paula
+ Top of ChipRAM on Blitter if BB RAM is fitted
+ Top of ChipRAM - 02 0000 if BB RAM is not fitted (rest used for volatile SWRAM)
+
 TODO: Add info on VERSION banks and repeating chipset/version
 
 # Workspaces Quick Overview
