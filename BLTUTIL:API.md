@@ -4,7 +4,9 @@ The [[Blitter Support ROM|BLTUTIL ROM]] provides a software API for controlling 
 
 # OSWORDS
 
+Note: all the OSWORDS are litte-endian, even on the 6x09. 
 
+TODO: the heap at present is cleared on Break. However, it is intended in future that it be retained either across break. At present because the 6x09 and 6502 use different endianness internally the heap cannot be retained when CPUs are switched but this may change in future. User-mode applications should not rely on the internal structure of the heap as this *will* change.
 
 ## OSWORD 7: SOUND
 
@@ -63,7 +65,14 @@ be &FF80 and the sys flag will be set
 
 Allocate a block of memory from the [[heap|BLTUTIL:Heap]]. Blocks are always allocated as a whole number of pages.
 
-First any previously freed memory will be searched for the smallest block that is large enough to fulfil the request. If no matching block is found then the heap will try to extend downwards, if there is not room then the call will fail and return $FFFF. The current implementation allows a maximum of 64 blocks on the heap.
+First any previously freed memory will be searched for the smallest block that is large enough to fulfil the request. If no matching block is found then the heap will try to extend downwards, if there is not room then the call will fail and return $FF in the high page number >$FF00. The lower byte of the return value (at offset 3) may indicate the reason for failure. Other failure codes may be added in future.
+
+        Error 
+                    0   Blitter/Paula not present
+                    1   Out of memory
+                    2   Out of free slots
+
+The current implementation allows a maximum of 64 blocks on the heap, this may change in future.
 
         Input
                 +3..4   Number of pages to allocate
