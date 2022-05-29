@@ -71,6 +71,7 @@ First any previously freed memory will be searched for the smallest block that i
                     0   Blitter/Paula not present
                     1   Out of memory
                     2   Out of free slots
+                    3   Bad request (either request too large or 0)
 
 The current implementation allows a maximum of 64 blocks on the heap, this may change in future.
 
