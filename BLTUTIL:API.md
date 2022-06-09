@@ -78,7 +78,7 @@ The current implementation allows a maximum of 64 blocks on the heap, this may c
         Input
                 +3..4   Number of pages to allocate
         Output
-                +3..4   Page number of memory block or $FFFF for fail
+                +3..4   Page number of memory block or $FFxx for fail (see above)
 
 The call may fail if there is not enough free space or the Blitter or Paula can't be found or a zero length block is requested.
 
