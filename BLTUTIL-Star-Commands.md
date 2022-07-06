@@ -24,6 +24,8 @@ The [[BLTUTIL ROM]] provides *Commands to manage sideways RAM/ROM/Flash, Heap Ma
 ## Utility
 
 * [[*XMDUMP|COMMAND:XMDUMP]]
+* [[*BLLOAD|COMMAND:BLLOAD]]
+* [[*BLSAVE|COMMAND:BLSAVE]]
 
 ## NoIce Debugger Commands
 
