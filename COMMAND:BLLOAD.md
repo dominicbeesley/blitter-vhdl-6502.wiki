@@ -1,4 +1,4 @@
-# *BLLOAD \<filename\> [#<dev>] [<load addr>]
+# *BLLOAD \<filename\> \[#\<dev\>\] \[\<load addr\>\]
 
 Load a file into ChipRAM / physical address space
 
