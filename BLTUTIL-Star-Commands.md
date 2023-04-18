@@ -10,6 +10,10 @@ The [[BLTUTIL ROM]] provides *Commands to manage sideways RAM/ROM/Flash, Heap Ma
 * [[*SRERASE|COMMAND:SRERASE]]
 * [[*SRLOAD|COMMAND:SRLOAD]]
 
+## CPU Throttling
+
+* [[*BLTURBO|Command:BLTURBO]]
+
 ## Sound Sample Management
 
 * [[*BLSOUND|COMMAND:BLSOUND]]
