@@ -19,4 +19,4 @@ available to the hard processor. This can be swapped by the SWROMx jumper.
 
 ## Throttle
 
-Certain ROMS may be "throttled" (see [[*BLTURBO|Command:BLTURBO]]). If showing the current ROM map a "T" in the first column indicates that this ROM is currently throttled. A T in the first column when showing the alternate rom set i.e. `\*ROMS X` show that that ROM is configured to be set to throttled at boot.
+Certain ROMS may be "throttled" (see [[*BLTURBO|Command:BLTURBO]]). If showing the current ROM map a "T" in the first column indicates that this ROM is currently throttled. A T in the first column when showing the alternate rom set i.e. `\*ROMS X` shows that the ROM slot is configured to be set to throttled at boot.
